@@ -6,7 +6,8 @@
     "meta": "侨中往事 · 1994—1997",
     "excerpt": "1997年中考放榜，我考到全班第二，跨过重点高中录取线。没人能把这与三年前那个被班主任戏称为“厕所里的蛆”的初一前排“小不点”联系起来。改变这一切的，既不是父母的严防死守，而是一段在十三岁到十五岁之间悄然降临的友谊……",
     "file": "articles/2026-12-14-qiaozhong-friends.md",
-    "visibility": "public"
+    "visibility": "protected",
+    "password": "1997NS"
   },
 {
     "slug": "thousand-yuan-vow",
@@ -15,7 +16,8 @@
     "meta": "往事 · 2000-2001年纪忆",
     "excerpt": "2001年盛夏，洪濑小镇疯传我在北京买彩票中了大奖。荒诞流言的背后，是母亲在关帝庙添下的千元香油钱，以及一年前那个深秋里，一家人从生死绝境中硬生生扒拉出来的买房生路……",
     "file": "articles/thousand-yuan-vow.md",
-    "visibility": "public"
+    "visibility": "protected",
+    "password": "16897168"
   },
   {
     "slug": "eldest-grandson",
@@ -23,8 +25,8 @@
     "subtitle": "——1993年冬天，与那块错过的生日蛋糕",
     "meta": "童年往事 · 1993年记忆",
     "excerpt": "十一岁那年，我从杂粮摊前被喊去参加堂弟的生日宴。满心期待着人生中的第一块生日蛋糕，却因“长孙”的虚名，被生生按在了二楼大人的酒桌上……",
-    "file": "articles/eldest-grandson.md",
-    "visibility": "public"
+    "visibility": "protected",
+    "password": "16897168"
   },
   {
     "slug": "love-story",
@@ -33,7 +35,8 @@
     "meta": "人间烟火 · 2009-2019记事",
     "excerpt": "‘这些年为什么你一直没有女朋友？’‘因为我一直等着遇见你啊。’在深圳隔着一条街住了三年未曾相遇，最终在网络里找到彼此。收录《贝之爱》三部曲、Jojo征文与十周年纪念文。",
     "file": "articles/love-story.md",
-    "visibility": "public"
+    "visibility": "protected",
+    "password": "16897168"
   },
   {
     "slug": "blind-date",
@@ -42,7 +45,8 @@
     "meta": "青春纪事 · 2009原案/2026重修",
     "excerpt": "何谓相亲？一场充满不确定性的社会实践活动。全景解密当年欲说还休的相亲肆号与伍号，记录2006-2009年间特区青年真实的婚恋浮世绘。",
     "file": "articles/blind-date.md",
-    "visibility": "public"
+    "visibility": "protected",
+    "password": "16897168"
   },
   {
     "slug": "ama",
@@ -51,7 +55,8 @@
     "meta": "家族记忆 · 2026年整理",
     "excerpt": "写给阿嬷与那段错位的南洋往事。走出电影院，我想起的却是我的阿嬷，以及我们家族那段跨越重洋、比电影残酷得多的真实人生……",
     "file": "articles/ama.md",
-    "visibility": "public"
+    "visibility": "protected",
+    "password": "16897168"
   },
   {
     "slug": "worldcup-2026",
