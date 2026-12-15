@@ -20,7 +20,7 @@
         </nav>
     </header>
 
-    <!-- 1. 文章列表视图（仅渲染 public 公开文章） -->
+    <!-- 1. 文章列表视图（渲染 public 公开文章与 protected 加密文章） -->
     <div id="articles-view"></div>
 
     <!-- 2. 精修版人生时间轴视图 -->
@@ -107,10 +107,11 @@ function renderArticleList() {
     const container = document.getElementById('articles-view');
     let html = '';
     articlesList.forEach(item => {
-        if (item.visibility === 'public') {
+        if (item.visibility === 'public' || item.visibility === 'protected') {
+            const lockPrefix = item.visibility === 'protected' ? '🔒 ' : '';
             html += `
             <div class="article-card" onclick="openArticle('${item.slug}')">
-                <h2>${escapeHtml(item.title)}</h2>
+                <h2>${lockPrefix}${escapeHtml(item.title)}</h2>
                 <div class="article-meta">${escapeHtml(item.meta || '')}</div>
                 <p class="article-excerpt">${escapeHtml(item.excerpt || '')}</p>
             </div>`;
@@ -156,8 +157,11 @@ async function openArticle(slug) {
     const contentEl = document.getElementById('art-content');
     const interactArea = document.getElementById('interaction-area');
 
-    if (art.visibility === 'private') {
-        const inputPwd = prompt("这是一篇私密记录，请输入访问密码：");
+    if (art.visibility === 'private' || art.visibility === 'protected') {
+        const promptMsg = art.visibility === 'private'
+            ? "这是一篇私密记录，请输入访问密码："
+            : "这是一篇加密文章，请输入访问密码：";
+        const inputPwd = prompt(promptMsg);
         if (inputPwd !== art.password) {
             contentEl.innerHTML = '<p style="color:#d9534f; text-align:center; padding:50px 0;">🔒 密码错误，无法查看正文。</p>';
             interactArea.style.display = 'none';
